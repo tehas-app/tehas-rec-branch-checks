@@ -1,0 +1,8 @@
+name: Gate
+on: push
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "workflow Gate, job verify, fails" && exit 1
